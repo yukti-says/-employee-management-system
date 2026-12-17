@@ -12,3 +12,5 @@ services:
     working_dir: /app/server
     volumes:
       - ./server:/app/server
+      # keep the modules installed in the image; the mount above would hide them
+      - /app/server/node_modules

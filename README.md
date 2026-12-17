@@ -21,13 +21,10 @@ A full-stack web application for managing employees and departments, built using
 ## 🧩 Features
 
 - 👥 **Employee Management**  
-  Add, view, update, and delete employees. Each employee is linked to a department.
+  Add, view, and delete employees in the browser. Each employee is linked to a department. Updating is available through the API.
 
 - 🏢 **Department Management**  
-  Add, view, update, and delete departments.
-
-- 🛡️ **Protected Role Handling**  
-  Employees with the role `"CEO"` cannot be deleted via the UI.
+  Add, view, and delete departments in the browser. Updating is available through the API.
 
 - 🌐 **RESTful API Endpoints**  
   Clean and robust backend routes for employees and departments.
@@ -54,7 +51,7 @@ employee-management/
 │   └── package.json
 ├── Dockerfile
 ├── docker-compose.yml
-├── .env
+├── .env                   # not committed
 ├── .env.example
 ├── .gitignore
 ├── .dockerignore
@@ -103,8 +100,7 @@ node server.js
 
 3. **Access Frontend:**
 
-- Open `client/index.html` manually  
-- Or visit: `http://localhost:3000` *(if served via Express)*
+- Visit `http://localhost:3000` (Express serves the frontend)
 
 ---
 
@@ -118,8 +114,8 @@ docker-compose up --build
 
 2. Access Application:
 
-- Frontend: `http://localhost:3000`  
-- Backend API: `http://localhost:3000/api`
+- Frontend: `http://localhost:3001`  
+- Backend API: `http://localhost:3001/api`
 
 ---
 
